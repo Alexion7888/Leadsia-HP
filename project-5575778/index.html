@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Leadsia - AI音声エージェントで業務を革新</title>
+    <meta name="description" content="Leadsiaは、SOPHIA(AI受付エージェント)、ALICE(AI営業エージェント)、LYDIA(AI営業管理エージェント)の3つのAI音声エージェントを提供し、ビジネスコミュニケーションを革新します。簡単3分セットアップ、ゼロタッチ運用、24時間365日サポート。" />
+    <meta name="keywords" content="AI音声エージェント, AI受付, AI営業, ビジネス自動化, Leadsia" />
+    <link rel="canonical" href="https://leadsia.com/" />
+    <meta name="last-modified" content="2025-01-01" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Leadsia - AI音声エージェントで業務を革新" />
+    <meta property="og:description" content="簡単3分セットアップ、ゼロタッチ運用のAI音声エージェント。SOPHIA、ALICE、LYDIAがあなたのビジネスをサポート。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://leadsia.com/" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Leadsia - AI音声エージェントで業務を革新" />
+    <meta name="twitter:description" content="簡単3分セットアップ、ゼロタッチ運用のAI音声エージェント。" />
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <!-- Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+JP:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    
+    <!-- Readdy Agent Widget -->
+    <script 
+      src="https://readdy.ai/api/public/assistant/widget?projectId=d91cdeb6-a8d1-40e2-8a63-eab9c6454d3b"
+      mode="hybrid"
+      voice-show-transcript="true"
+      theme="light"
+      size="compact"
+      radius="large"
+      accent-color="#2563eb"
+      button-base-color="#2563eb"
+      button-accent-color="#FFFFFF"
+      main-label="AIアシスタント MIRA"
+    ></script>
+
+    <style>
+      /* MIRA avatar for floating button */
+      #vapi-widget-floating-button {
+        background-image: url('https://static.readdy.ai/image/a53d3d7282894313914d374daebe2d49/b8f4309a5b2a8127035876b42341ae03.jpeg') !important;
+        background-size: cover !important;
+        background-position: center !important;
+        background-repeat: no-repeat !important;
+        border-radius: 50% !important;
+        width: 64px !important;
+        height: 64px !important;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3) !important;
+        border: 3px solid white !important;
+      }
+      
+      #vapi-widget-floating-button:hover {
+        box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4) !important;
+        transform: scale(1.05) !important;
+      }
+      
+      /* Hide default icons/text in button */
+      #vapi-widget-floating-button svg,
+      #vapi-widget-floating-button i,
+      #vapi-widget-floating-button span {
+        display: none !important;
+      }
+    </style>
+
+    <script>
+      // Simple script to apply MIRA avatar styling
+      function applyMiraStyles() {
+        const button = document.querySelector('#vapi-widget-floating-button');
+        if (button) {
+          // Hide all child elements
+          const children = button.querySelectorAll('*');
+          children.forEach(el => el.style.display = 'none');
+        }
+      }
+
+      // Apply styles when widget loads
+      setTimeout(applyMiraStyles, 1000);
+      
+      // Reapply on any changes
+      const observer = new MutationObserver(applyMiraStyles);
+      setTimeout(() => {
+        observer.observe(document.body, { childList: true, subtree: true });
+      }, 1000);
+    </script>
+  </body>
+</html>

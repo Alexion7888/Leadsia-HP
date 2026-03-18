@@ -1,0 +1,206 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    overflow-x: hidden;
+    scroll-behavior: auto;
+  }
+  
+  html {
+    overflow-y: auto;
+  }
+}
+
+@layer utilities {
+  @keyframes voiceWave {
+    0%, 100% {
+      height: 30px;
+    }
+    50% {
+      height: 50px;
+    }
+  }
+}
+
+@keyframes pulse-ring {
+  0% {
+    transform: scale(0.5);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+@keyframes triple-square-pulse-1 {
+  0% {
+    transform: scale(0.3) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2) rotate(15deg);
+    opacity: 0;
+  }
+}
+
+@keyframes triple-square-pulse-2 {
+  0% {
+    transform: scale(0.3) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2) rotate(30deg);
+    opacity: 0;
+  }
+}
+
+@keyframes triple-square-pulse-3 {
+  0% {
+    transform: scale(0.3) rotate(0deg);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(2) rotate(45deg);
+    opacity: 0;
+  }
+}
+
+.triple-square-pulse-1 {
+  width: 180px;
+  height: 180px;
+  border: 1.5px solid;
+  border-image: linear-gradient(135deg, #00D4FF, #8B5CF6) 1;
+  animation: triple-square-pulse-1 5s ease-out infinite;
+}
+
+.triple-square-pulse-2 {
+  width: 180px;
+  height: 180px;
+  border: 1.5px solid;
+  border-image: linear-gradient(135deg, #00D4FF, #8B5CF6) 1;
+  animation: triple-square-pulse-2 5s ease-out infinite;
+  animation-delay: 0.5s;
+}
+
+.triple-square-pulse-3 {
+  width: 180px;
+  height: 180px;
+  border: 1.5px solid;
+  border-image: linear-gradient(135deg, #00D4FF, #8B5CF6) 1;
+  animation: triple-square-pulse-3 5s ease-out infinite;
+  animation-delay: 1s;
+}
+
+/* Pulse Ring Animation for ALICE */
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(3);
+    opacity: 0;
+  }
+}
+
+@keyframes float-1 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  25% {
+    transform: translate(10px, -15px) scale(1.05);
+  }
+  50% {
+    transform: translate(-5px, -25px) scale(0.95);
+  }
+  75% {
+    transform: translate(-15px, -10px) scale(1.02);
+  }
+}
+
+@keyframes float-2 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  33% {
+    transform: translate(-20px, 15px) scale(1.08);
+  }
+  66% {
+    transform: translate(15px, 20px) scale(0.92);
+  }
+}
+
+@keyframes float-3 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  30% {
+    transform: translate(15px, 20px) scale(0.95);
+  }
+  60% {
+    transform: translate(-10px, 10px) scale(1.05);
+  }
+}
+
+@keyframes float-4 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  40% {
+    transform: translate(-15px, -20px) scale(1.06);
+  }
+  80% {
+    transform: translate(10px, -15px) scale(0.94);
+  }
+}
+
+@keyframes float-5 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  35% {
+    transform: translate(20px, -10px) scale(1.04);
+  }
+  70% {
+    transform: translate(-15px, 15px) scale(0.96);
+  }
+}
+
+@keyframes float-6 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  45% {
+    transform: translate(-10px, 20px) scale(1.07);
+  }
+  90% {
+    transform: translate(15px, -15px) scale(0.93);
+  }
+}
+
+.animate-float-1 {
+  animation: float-1 8s ease-in-out infinite;
+}
+
+.animate-float-2 {
+  animation: float-2 10s ease-in-out infinite;
+}
+
+.animate-float-3 {
+  animation: float-3 7s ease-in-out infinite;
+}
+
+.animate-float-4 {
+  animation: float-4 9s ease-in-out infinite;
+}
+
+.animate-float-5 {
+  animation: float-5 11s ease-in-out infinite;
+}
+
+.animate-float-6 {
+  animation: float-6 6s ease-in-out infinite;
+}
